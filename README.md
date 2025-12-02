@@ -6,7 +6,7 @@ This is a very small Node.js app used for Kubernetes beginner lab tasks.
 node app.js
 
 ## Docker build
-docker build -t kube-lab-app .
+docker build -t kube-lab-app:v1 .
 
 ## Docker run
-docker run -p 3000:3000 kube-lab-app
+docker run -p 8080:8080 kube-lab-app:v1
